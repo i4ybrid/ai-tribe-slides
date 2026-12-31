@@ -6,8 +6,8 @@ Slides for Eric Hu's 60-minute Advanced session at AI Tribe. There is no build s
 
 | File | What it is |
 |---|---|
-| `index.html` | 22-slide HTML deck — self-contained (~5 MB; fonts, logos, scenes and memes embedded) |
-| `ai-tribe-eric-hu.pptx` | The PowerPoint version of the same 22 slides |
+| `index.html` | 24-slide HTML deck — self-contained (~5 MB; fonts, logos, scenes and memes embedded) |
+| `ai-tribe-eric-hu.pptx` | The PowerPoint version of the same 24 slides |
 
 ## Requirements
 
@@ -31,34 +31,36 @@ python3 -m http.server
 - Click a **dot** to jump to a slide; a slide counter sits bottom-right
 - Deep links work too: `index.html#12` opens slide 12
 
-## The 22 slides
+## The 24 slides
 
 1. Hi, I'm Eric Hu
 2. AI Censorship and How to Get Around It (Advanced)
 3. What you'll be able to do
-4. Our 60 minutes together
-5. Part 1 — Why AI says no
-6. Refusal is not knowledge. It is a learned habit.
-7. Why the AI says no (pigeon meme)
-8. Risky words that are not risky
-9. 45% — how often it refuses for no reason
-10. Part 2 — Ways around it
-11. Four moves that get answers
-12. Instead of giving up
-13. A real refusal
-14. Part 3 — Run your own model
-15. Remove the habit (Drake meme)
-16. What my local model does that the cloud will not (Yo Dawg meme)
-17. Hack my TV, my VR, port GTA 6 (Ancient Aliens meme)
-18. Where the uncensored models went — 4,960
-19. Try it yourself (5 minutes)
-20. What to take home
-21. Questions?
-22. Let's stay in touch
+4. Part 1 — Why AI says no
+5. Refusal is not knowledge. It is a learned habit.
+6. Why the AI says no (pigeon meme)
+7. Risky words that are not risky
+8. 45% — how often it refuses for no reason
+9. Part 2 — Ways around it
+10. Four moves that get answers
+11. Instead of giving up
+12. A real refusal
+13. Part 3 — Run your own model
+14. Remove the habit (abliteration diagram)
+15. Abliterated is not uncensored
+16. Where to get them (abliterated.ai, Hugging Face)
+17. This is not free (capability results)
+18. What my local model does that the cloud will not (CAPTCHA Yo Dawg)
+19. Hack my TV, my VR, port GTA 6 (Ancient Aliens)
+20. Where the uncensored models went — 4,960
+21. Try it yourself (5 minutes)
+22. What to take home
+23. Questions?
+24. Let's stay in touch
 
 ## Sources and notes
 
-- Statistics, quotes and outside claims carry a source line on the slide.
+- Statistics, quotes and outside claims carry a clickable source line on the slide.
 - Detailed sources, caveats and the graveyard numbers live in the speaker notes of the PPTX.
 - Built from the AI Tribe speaker guide and kit (palette, Outfit Bold + Figtree, logo placement, slide layout).
 - Meme images use the Imgflip template library.
